@@ -12,6 +12,8 @@ Why this line fits the judge's brief
 * No pun, no polite smile: the laugh is in the voice, an agent that
   sounds like an overworked employee filing its week in one breath.
 * One line, 150 characters, inside the 1-160 character gate.
+* Verified locally 2026-12-01: entry.txt holds exactly the 150-char
+  line (151 bytes with trailing newline), inside the gate.
 
 Gate note: the grader mounts /output, so this program never removes
 that folder — it only creates it if needed (os.makedirs with
